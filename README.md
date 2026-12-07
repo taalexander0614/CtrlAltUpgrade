@@ -38,6 +38,7 @@ Everything here comes from real use in a school district and has been sanitized:
 | [Phishing Triage Score](n8n/Phishing%20Triage%20Score/) | Rule-based score for user-reported phishing in n8n, with a plain-language reason for every point. [Write-up](https://www.ctrlaltupgrade.com/blog/phishing-triage-score/). |
 | [Palo Alto Unblocked Threats](Wazuh/Palo%20Alto%20Unblocked%20Threats/) | Wazuh rules that alert only on firewall threats that got through and on sinkholed DNS lookups, with repeats folded into one alert. [Write-up](https://www.ctrlaltupgrade.com/blog/firewall-threats-that-got-through/). |
 | [Dashboard Colour Check](Zabbix/Dashboard%20Colour%20Check/) | Checks dashboard colours against light and dark theme backgrounds at once (WCAG contrast), for tools that store one colour for both themes. [Write-up](https://www.ctrlaltupgrade.com/blog/zabbix-dashboards-both-themes/). |
+| [Mask Secrets Before Logging](Wazuh/Mask%20Secrets%20Before%20Logging/) | Python module that masks passwords, tokens and keys in an event before it reaches a log or SIEM feed, keeping the key so the audit trail still shows what changed. [Write-up](https://www.ctrlaltupgrade.com/blog/secrets-in-logs-and-run-history/). |
 
 ## Conventions
 - **Variables at the top.** Each script starts with the values you change: organization name, URLs, tenant and app IDs.
